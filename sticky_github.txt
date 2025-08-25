@@ -1,0 +1,1 @@
+https://github.com/SpyingPear/Task-12---Django---Sticky-Notes-Application
